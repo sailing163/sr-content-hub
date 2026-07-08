@@ -1,0 +1,10 @@
+{
+  "name":"sailracer/sr-content-hub",
+  "type":"wordpress-plugin",
+  "autoload":{
+    "psr-4":{
+      "SRContentHub\\":"includes/"
+    }
+  },
+  "require":{}
+}
