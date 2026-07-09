@@ -3,7 +3,7 @@
         'name' => 'sailracer/sr-content-hub',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '462f214df472e15bbdd39068a6482182112f161a',
+        'reference' => '83d57d4498d4772bc63515509a464d859e0a3a44',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'sailracer/sr-content-hub' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '462f214df472e15bbdd39068a6482182112f161a',
+            'reference' => '83d57d4498d4772bc63515509a464d859e0a3a44',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
