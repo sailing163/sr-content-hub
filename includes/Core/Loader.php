@@ -8,7 +8,7 @@ class Loader
 {
     private array $modules = [];
 
-    public function register($module): void
+    public function register(object $module): void
     {
         $this->modules[] = $module;
     }
