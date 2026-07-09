@@ -1,6 +1,6 @@
 <?php
 
-namespace SRContentHub;
+namespace SRContentHub\Core;
 
 defined('ABSPATH') || exit;
 
