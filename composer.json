@@ -6,5 +6,7 @@
       "SRContentHub\\":"includes/"
     }
   },
-  "require":{}
+  "require-dev": {
+    "php-stubs/wordpress-stubs": "^7.0"
+  }
 }
